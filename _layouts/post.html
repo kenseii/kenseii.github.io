@@ -2,16 +2,24 @@
 layout: default
 ---
 
-<article class="post">
-  <h1>{{ page.title }}</h1>
+<article class="blog-article-surface">
+  <div class="content-wrapper">
+    <div class="article-column">
+      <h1 class="article-title">
+        <mark class="mark-indigo">{{ page.title }}</mark>
+      </h1>
 
-  <div class="entry">
-    {{ content }}
+      <div class="article-meta-row">
+        <div class="article-meta-value">Written on {{ page.date | date: "%B %e, %Y" }}</div>
+      </div>
+
+      <hr class="article-rule" />
+
+      <div class="blog-article-content">
+        {{ content }}
+      </div>
+
+      {% include disqus.html %}
+    </div>
   </div>
-
-  <div class="date">
-    Written on {{ page.date | date: "%B %e, %Y" }}
-  </div>
-
-  {% include disqus.html %}
 </article>

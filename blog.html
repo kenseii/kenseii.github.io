@@ -3,19 +3,35 @@ layout: default
 published: true
 ---
 
-{% include meta.html %}
+<section class="blog-index-band">
+  <div class="content-wrapper">
+    <h1 class="blog-index-heading">
+      <mark class="mark-indigo">Blog</mark>
+    </h1>
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
-
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-
-      <div class="entry">
-        {{ post.excerpt }}
+    <form class="blog-search-form" id="blog-search-form" role="search">
+      <div class="blog-search-wrap">
+        <label for="articleSearch" class="sr-only">Search articles</label>
+        <svg class="blog-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          id="articleSearch"
+          class="blog-search-input"
+          placeholder="Search..."
+          autocomplete="off"
+        />
       </div>
+    </form>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
+    <p class="blog-no-results js-no-results is-hidden">No results found.</p>
+
+    <div class="article-grid">
+      {% for post in site.posts %}
+        {% include article-preview.html post=post %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

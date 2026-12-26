@@ -3,15 +3,41 @@ layout: default
 published: true
 ---
 
-<div class="intro">  
-My SEO settings aren't that great so if you are here you probably know my name ;-)
-<br>
-I spend my days working in tech and evenings practicing martial arts.
-<br>
-<br>
-The reason this web exists is so that i can have a place to publish some notes on things i am working on or learning and maybe... market my skills/solutions. Having that said i might write about non-tech related topics once in a while.
-<br>
-<br>
-Untill next time, wear a mask.
+<section class="hero-grid-section">
+  <div id="modal-move-target" class="retro-window-wrap">
+    <div class="retro-shadow-outer" aria-hidden="true"></div>
+    <div class="retro-shadow-mid" aria-hidden="true"></div>
 
-</div>
+    <div class="retro-window">
+      <div id="modal-header" class="retro-titlebar" title="Drag to move window (double-click to reset)">
+        <div class="retro-controls">
+          <button type="button" class="retro-dot retro-dot-red js-reset-window" aria-label="Reset window position"></button>
+          <button type="button" class="retro-dot retro-dot-yellow js-reset-window" aria-label="Reset window position"></button>
+          <button type="button" class="retro-dot retro-dot-green js-reset-window" aria-label="Reset window position"></button>
+        </div>
+        <div class="retro-title-text">{{ site.name }}</div>
+        <div class="retro-title-spacer" aria-hidden="true"></div>
+      </div>
+
+      <div class="retro-body">
+        <div class="retro-avatar-col">
+          <img class="retro-avatar" src="{{ site.avatar }}" alt="{{ site.name }}" />
+        </div>
+
+        <div class="retro-message">
+          <p>
+            My SEO settings aren't that great so if you are here you probably know my name ;-)
+            <br />
+            I spend my days working in tech and evenings practicing martial arts.
+          </p>
+          <p>
+            The reason this web exists is so that i can have a place to publish some notes on things i am working on or learning and maybe... market my skills/solutions. Having that said i might write about non-tech related topics once in a while.
+          </p>
+          <p>
+            Untill next time, wear a mask.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

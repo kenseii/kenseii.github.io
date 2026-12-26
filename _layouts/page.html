@@ -2,11 +2,16 @@
 layout: default
 ---
 
-<article class="page">
-
-  <h1>{{ page.title }}</h1>
-
-  <div class="entry">
-    {{ content }}
+<article class="blog-article-surface">
+  <div class="content-wrapper">
+    <div class="article-column">
+      <h1 class="article-title">
+        <mark class="mark-indigo">{{ page.title }}</mark>
+      </h1>
+      <hr class="article-rule" />
+      <div class="blog-article-content">
+        {{ content }}
+      </div>
+    </div>
   </div>
 </article>

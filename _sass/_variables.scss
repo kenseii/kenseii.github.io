@@ -1,27 +1,44 @@
+/* Design tokens matching holdenrehg.com */
 
-//
-// VARIABLES
-//
+:root {
+  /* Surfaces */
+  --bg-page: #fafaf8;
+  --bg-white: #ffffff;
+  --bg-hero-yellow: #fef9c3;
 
-// Colors
-$blue: #4183C4;
+  /* Brand & accent palette */
+  --indigo-50: #f5f3ff;
+  --indigo-100: #ede9fe;
+  --indigo-800: #5b21b6;
+  --indigo-900: #3c366b;
+  --purple-600: #7c3aed;
+  --purple-800: #5b21b6;
+  --yellow-500: #eab308;
+  --yellow-600: #d97706;
+  --orange-50: #fff7ed;
 
-// Grays
-$black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
-$lightGray: #eee;
-$white: #fff;
+  /* Cool grays */
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
 
-// Font stacks
-$helvetica: Helvetica, Arial, sans-serif;
-$helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
-$georgia: Georgia, serif;
+  /* Cards & code */
+  --card-dark-bg: #292b2b;
+  --card-dark-muted: #cbd5e1;
+  --code-inline-bg: #efefed;
+  --code-block-bg: #011627;
 
-// Mobile breakpoints
-@mixin mobile {
-  @media screen and (max-width: 640px) {
-    @content;
-  }
+  /* Font stacks with Japanese sans-serif fallbacks */
+  --font-roboto: 'Roboto Condensed', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Meiryo', sans-serif;
+  --font-vollkorn: 'Vollkorn', Georgia, serif;
+  --font-knewave: 'Knewave', cursive;
+  --font-helvetica: 'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Meiryo', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
