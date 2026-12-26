@@ -1,15 +1,15 @@
-/* Home page: graph-paper hero and draggable OS window */
+/* Home page: Kanagawa grid canvas and draggable retro window */
 
 .hero-grid-section {
   min-height: calc(100vh - 250px);
   display: flex;
   align-items: center;
-  background-color: var(--bg-hero-yellow);
+  background-color: var(--hero-ink);
   background-size: 100% 100%, 24px 24px, 24px 24px;
   background-image:
-    linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)),
-    linear-gradient(rgba(230, 183, 150, 0.35) 1px, transparent 0),
-    linear-gradient(90deg, rgba(230, 183, 150, 0.12) 1px, transparent 0);
+    linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)),
+    linear-gradient(rgba(126, 156, 216, 0.08) 1px, transparent 0),
+    linear-gradient(90deg, rgba(126, 156, 216, 0.05) 1px, transparent 0);
   padding: 4rem 1.5rem 6rem;
   overflow: visible;
 }
@@ -48,29 +48,31 @@
   position: absolute;
   width: 100%;
   height: 100%;
-  border: 2px solid var(--gray-900);
   pointer-events: none;
 }
 
 .retro-shadow-outer {
   top: 14px;
   left: 14px;
-  background: var(--gray-400);
+  background: var(--sumi-ink-0);
+  border: 2px solid var(--wave-blue-2);
   z-index: -2;
 }
 
 .retro-shadow-mid {
   top: 7px;
   left: 7px;
-  background: var(--gray-100);
+  background: var(--wave-blue-1);
+  border: 2px solid var(--sumi-ink-5);
   z-index: -1;
 }
 
 .retro-window {
   display: flex;
   flex-direction: column;
-  background: var(--gray-100);
-  border: 2px solid var(--gray-900);
+  background: var(--sumi-ink-3);
+  border: 2px solid var(--sumi-ink-5);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
 }
 
 .retro-titlebar {
@@ -79,12 +81,12 @@
   justify-content: space-between;
   width: 100%;
   padding: 0.35rem 0.6rem;
-  border-bottom: 2px solid var(--gray-900);
-  background: linear-gradient(to bottom, var(--gray-50), var(--gray-300));
+  border-bottom: 2px solid var(--sumi-ink-5);
+  background: linear-gradient(to bottom, var(--sumi-ink-4), var(--sumi-ink-3));
   font-family: var(--font-helvetica);
   font-size: 0.75rem;
   line-height: 1.2;
-  color: var(--gray-800);
+  color: var(--fuji-white);
   cursor: grab;
   user-select: none;
   -webkit-user-select: none;
@@ -105,28 +107,28 @@
   width: 16px;
   height: 16px;
   border-radius: 9999px;
-  border: 2px solid var(--gray-900);
+  border: 2px solid var(--sumi-ink-0);
   cursor: pointer;
   padding: 0;
 }
 
 .retro-dot-red {
-  background: linear-gradient(to bottom, #fecaca, #f87171);
+  background: linear-gradient(to bottom, var(--wave-red), var(--autumn-red));
 }
 
 .retro-dot-yellow {
-  background: linear-gradient(to bottom, #fef08a, #facc15);
+  background: linear-gradient(to bottom, var(--carp-yellow), var(--boat-yellow));
 }
 
 .retro-dot-green {
-  background: linear-gradient(to bottom, #bbf7d0, #4ade80);
+  background: linear-gradient(to bottom, var(--spring-green), var(--autumn-green));
 }
 
 .retro-title-text {
   flex: 1;
   text-align: center;
   font-weight: 600;
-  color: var(--gray-800);
+  color: var(--fuji-white);
 }
 
 .retro-title-spacer {
@@ -166,9 +168,9 @@
   width: 128px;
   height: 128px;
   border-radius: 9999px;
-  border: 4px solid var(--gray-100);
+  border: 3px solid var(--sumi-ink-4);
   object-fit: cover;
-  box-shadow: 0 0 0 1px var(--gray-300);
+  box-shadow: 0 0 0 1px var(--sumi-ink-5);
 }
 
 .retro-message {
@@ -179,14 +181,14 @@
   font-family: var(--font-mono);
   font-size: 12.5px;
   line-height: 22px;
-  color: var(--gray-600);
+  color: var(--fuji-white);
 }
 
 .retro-message a {
-  color: var(--yellow-600);
+  color: var(--carp-yellow);
   text-decoration: underline;
 }
 
 .retro-message a:hover {
-  opacity: 0.8;
+  color: var(--spring-blue);
 }

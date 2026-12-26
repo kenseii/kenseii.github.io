@@ -1,4 +1,4 @@
-/* Inline code and Night-Owl dark Rouge syntax highlighting */
+/* Inline code and Kanagawa.nvim Rouge syntax highlighting */
 
 code {
   font-family: var(--font-mono);
@@ -6,8 +6,9 @@ code {
 }
 
 :not(pre) > code {
-  background-color: var(--code-inline-bg);
-  color: var(--gray-900);
+  background-color: var(--sumi-ink-3);
+  color: var(--carp-yellow);
+  border: 1px solid var(--sumi-ink-4);
   padding: 0.14rem 0.35rem;
   border-radius: 3px;
 }
@@ -15,7 +16,8 @@ code {
 .highlight {
   margin: 1.75rem 0;
   border-radius: 4px;
-  background-color: var(--code-block-bg);
+  background-color: var(--sumi-ink-0);
+  border: 1px solid var(--sumi-ink-3);
   overflow-x: auto;
 }
 
@@ -23,8 +25,8 @@ pre.highlight,
 .highlight pre {
   margin: 0;
   padding: 1.25rem 1.5rem;
-  background-color: var(--code-block-bg);
-  color: #d6deeb;
+  background-color: var(--sumi-ink-0);
+  color: var(--fuji-white);
   font-family: var(--font-mono);
   font-size: 0.88rem;
   line-height: 1.55;
@@ -42,32 +44,39 @@ pre.highlight,
 .highlight pre code {
   background: transparent;
   color: inherit;
+  border: 0;
   padding: 0;
   font-size: inherit;
 }
 
-/* Night-Owl inspired Rouge token colors */
+/* Kanagawa.nvim Rouge token colors */
 .highlight .c,
 .highlight .cm,
 .highlight .c1,
 .highlight .cs,
 .highlight .cd {
-  color: #637777;
+  color: #727169;
   font-style: normal;
 }
 
 .highlight .k,
-.highlight .kc,
 .highlight .kd,
 .highlight .kn,
 .highlight .kp,
 .highlight .kr,
 .highlight .ow {
-  color: #c792ea;
+  color: var(--oni-violet);
 }
 
-.highlight .kt {
-  color: #ffcb8b;
+.highlight .kc,
+.highlight .no {
+  color: var(--surimi-orange);
+}
+
+.highlight .kt,
+.highlight .nc,
+.highlight .nn {
+  color: var(--wave-aqua);
 }
 
 .highlight .s,
@@ -79,13 +88,13 @@ pre.highlight,
 .highlight .sx,
 .highlight .s1,
 .highlight .ss {
-  color: #ecc48d;
+  color: var(--spring-green);
 }
 
 .highlight .se,
 .highlight .si,
 .highlight .sr {
-  color: #f78c6c;
+  color: var(--boat-yellow);
 }
 
 .highlight .m,
@@ -94,43 +103,34 @@ pre.highlight,
 .highlight .mi,
 .highlight .mo,
 .highlight .il {
-  color: #f78c6c;
+  color: var(--sakura-pink);
 }
 
-.highlight .na {
-  color: #addb67;
+.highlight .na,
+.highlight .nt,
+.highlight .nd {
+  color: var(--carp-yellow);
 }
 
 .highlight .nb,
 .highlight .bp {
-  color: #82aaff;
+  color: var(--spring-blue);
 }
 
-.highlight .nc,
-.highlight .nn {
-  color: #ffcb8b;
+.highlight .nf {
+  color: var(--crystal-blue);
 }
 
-.highlight .no,
 .highlight .nv,
 .highlight .vc,
 .highlight .vg,
 .highlight .vi {
-  color: #7fdbca;
-}
-
-.highlight .nf,
-.highlight .nd {
-  color: #82aaff;
-}
-
-.highlight .nt {
-  color: #7fdbca;
+  color: var(--wave-red);
 }
 
 .highlight .o,
 .highlight .p {
-  color: #c792ea;
+  color: var(--boat-yellow);
 }
 
 .highlight .n,
@@ -138,25 +138,22 @@ pre.highlight,
 .highlight .py,
 .highlight .nl,
 .highlight .w {
-  color: #d6deeb;
+  color: var(--fuji-white);
 }
 
 .highlight .err,
-.highlight .gr {
-  color: #ef5350;
-}
-
+.highlight .gr,
 .highlight .gd {
-  color: #ef5350;
+  color: var(--autumn-red);
 }
 
 .highlight .gi {
-  color: #addb67;
+  color: var(--autumn-green);
 }
 
 .highlight .gh,
 .highlight .gu,
 .highlight .gs {
-  color: #82aaff;
+  color: var(--crystal-blue);
   font-weight: 700;
 }

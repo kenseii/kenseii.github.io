@@ -83,7 +83,12 @@ img {
 hr {
   height: 0;
   border: 0;
-  border-top: 1px solid var(--gray-300);
+  border-top: 1px solid var(--sumi-ink-4);
+}
+
+::selection {
+  background: var(--wave-blue-2);
+  color: var(--fuji-white);
 }
 
 table {

@@ -1,39 +1,37 @@
-/* Design tokens matching holdenrehg.com */
+/* Omarchy Kanagawa design tokens */
 
 :root {
-  /* Surfaces */
-  --bg-page: #fafaf8;
-  --bg-white: #ffffff;
-  --bg-hero-yellow: #fef9c3;
+  /* Sumi Ink surfaces & borders */
+  --sumi-ink-0: #16161d;
+  --sumi-ink-1: #1f1f28;
+  --sumi-ink-2: #23232e;
+  --sumi-ink-3: #2a2a37;
+  --sumi-ink-4: #363646;
+  --sumi-ink-5: #54546d;
+  --hero-ink: #1a1a22;
 
-  /* Brand & accent palette */
-  --indigo-50: #f5f3ff;
-  --indigo-100: #ede9fe;
-  --indigo-800: #5b21b6;
-  --indigo-900: #3c366b;
-  --purple-600: #7c3aed;
-  --purple-800: #5b21b6;
-  --yellow-500: #eab308;
-  --yellow-600: #d97706;
-  --orange-50: #fff7ed;
+  /* Wave Blue highlights */
+  --wave-blue-1: #223249;
+  --wave-blue-2: #2d4f67;
 
-  /* Cool grays */
-  --gray-50: #f9fafb;
-  --gray-100: #f3f4f6;
-  --gray-200: #e5e7eb;
-  --gray-300: #d1d5db;
-  --gray-400: #9ca3af;
-  --gray-500: #6b7280;
-  --gray-600: #4b5563;
-  --gray-700: #374151;
-  --gray-800: #1f2937;
-  --gray-900: #111827;
+  /* Fuji White foregrounds */
+  --fuji-white: #dcd7ba;
+  --old-white: #c8c093;
+  --muted-violet: #938aa9;
 
-  /* Cards & code */
-  --card-dark-bg: #292b2b;
-  --card-dark-muted: #cbd5e1;
-  --code-inline-bg: #efefed;
-  --code-block-bg: #011627;
+  /* Kanagawa accents */
+  --crystal-blue: #7e9cd8;
+  --spring-blue: #7fb4ca;
+  --carp-yellow: #e6c384;
+  --boat-yellow: #c0a36e;
+  --oni-violet: #957fb8;
+  --spring-green: #98bb6c;
+  --autumn-green: #76946a;
+  --wave-red: #e46876;
+  --autumn-red: #c34043;
+  --wave-aqua: #7aa89f;
+  --surimi-orange: #ffa066;
+  --sakura-pink: #d27e99;
 
   /* Font stacks with Japanese sans-serif fallbacks */
   --font-roboto: 'Roboto Condensed', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Meiryo', sans-serif;
