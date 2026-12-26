@@ -1,0 +1,121 @@
+<header class="site-header">
+  <!-- Desktop Header -->
+  <div class="site-header-desktop">
+    <nav class="header-nav-stack" aria-label="Primary navigation">
+      <a class="header-nav-link" href="{{ site.baseurl }}/">
+        <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+          <polyline points="5 12 3 12 12 3 21 12 19 12"></polyline>
+          <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"></path>
+          <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"></path>
+        </svg>
+        <span>Home</span>
+      </a>
+      <a class="header-nav-link" href="{{ site.baseurl }}/about">
+        <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+          <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"></path>
+        </svg>
+        <span>About</span>
+      </a>
+      <a class="header-nav-link" href="{{ site.baseurl }}/blog">
+        <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+          <path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11"></path>
+          <line x1="8" y1="8" x2="12" y2="8"></line>
+          <line x1="8" y1="12" x2="12" y2="12"></line>
+          <line x1="8" y1="16" x2="12" y2="16"></line>
+        </svg>
+        <span>Blog</span>
+      </a>
+      {% if site.footer-links.email %}
+      <a class="header-nav-link" href="mailto:{{ site.footer-links.email }}">
+        <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+          <line x1="10" y1="14" x2="21" y2="3"></line>
+          <path d="M21 3l-6.5 18a0.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a0.55 .55 0 0 1 0 -1l18 -6.5"></path>
+        </svg>
+        <span>Email</span>
+      </a>
+      {% endif %}
+    </nav>
+
+    <a class="header-brand" href="{{ site.baseurl }}/">
+      <span class="header-brand-monogram">{{ site.name }}</span>
+      <span class="header-brand-name">{{ site.description }}</span>
+    </a>
+
+    {% include socials.html class="social-links-header" %}
+  </div>
+
+  <!-- Mobile Fixed Header -->
+  <div class="site-header-mobile">
+    <div class="mobile-header-bar">
+      <a class="mobile-brand" href="{{ site.baseurl }}/">
+        <img class="mobile-brand-avatar" src="{{ site.avatar }}" alt="{{ site.name }}" />
+        <span>{{ site.name }}</span>
+      </a>
+
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        class="mobile-menu-btn"
+        aria-expanded="false"
+        aria-controls="mobile-nav-panel"
+        aria-label="Toggle navigation menu"
+      >
+        <svg id="mobile-icon-open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <svg id="mobile-icon-close" class="is-hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav-panel" class="mobile-nav-panel is-hidden">
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a class="mobile-nav-link" href="{{ site.baseurl }}/">
+          <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <polyline points="5 12 3 12 12 3 21 12 19 12"></polyline>
+            <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"></path>
+            <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"></path>
+          </svg>
+          <span>Home</span>
+        </a>
+        <a class="mobile-nav-link" href="{{ site.baseurl }}/about">
+          <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+            <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"></path>
+          </svg>
+          <span>About</span>
+        </a>
+        <a class="mobile-nav-link" href="{{ site.baseurl }}/blog">
+          <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11"></path>
+            <line x1="8" y1="8" x2="12" y2="8"></line>
+            <line x1="8" y1="12" x2="12" y2="12"></line>
+            <line x1="8" y1="16" x2="12" y2="16"></line>
+          </svg>
+          <span>Blog</span>
+        </a>
+        {% if site.footer-links.email %}
+        <a class="mobile-nav-link" href="mailto:{{ site.footer-links.email }}">
+          <svg xmlns="http://www.w3.org/2000/svg" class="header-nav-icon" viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+            <path d="M21 3l-6.5 18a0.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a0.55 .55 0 0 1 0 -1l18 -6.5"></path>
+          </svg>
+          <span>Email</span>
+        </a>
+        {% endif %}
+      </nav>
+      {% include socials.html class="social-links-mobile" %}
+    </div>
+  </div>
+  <div class="mobile-header-spacer" aria-hidden="true"></div>
+</header>

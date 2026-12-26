@@ -1,0 +1,20 @@
+{% assign card_post = include.post %}
+{% assign card_excerpt = card_post.excerpt | strip_html | normalize_whitespace | truncate: 190 %}
+{% assign card_search = card_post.title | append: " " | append: card_excerpt | downcase %}
+<a
+  href="{{ site.baseurl }}{{ card_post.url }}"
+  class="article-card js-article-card {% if card_post.cover_image %}article-card-cover{% else %}article-card-dark{% endif %}"
+  data-search="{{ card_search | escape }}"
+>
+  {% if card_post.cover_image %}
+  <div class="article-card-cover-media">
+    <img src="{{ card_post.cover_image }}" alt="{{ card_post.title | escape }}" loading="lazy" />
+  </div>
+  {% endif %}
+  <p class="article-card-date">{{ card_post.date | date: "%B %e, %Y" }}</p>
+  <p class="article-card-title">{{ card_post.title }}</p>
+  {% if card_excerpt != "" %}
+  <p class="article-card-excerpt">{{ card_excerpt }}</p>
+  {% endif %}
+  <span class="article-card-readmore">Read More</span>
+</a>

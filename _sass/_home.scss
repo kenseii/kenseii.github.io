@@ -1,0 +1,192 @@
+/* Home page: graph-paper hero and draggable OS window */
+
+.hero-grid-section {
+  min-height: calc(100vh - 250px);
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-hero-yellow);
+  background-size: 100% 100%, 24px 24px, 24px 24px;
+  background-image:
+    linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)),
+    linear-gradient(rgba(230, 183, 150, 0.35) 1px, transparent 0),
+    linear-gradient(90deg, rgba(230, 183, 150, 0.12) 1px, transparent 0);
+  padding: 4rem 1.5rem 6rem;
+  overflow: visible;
+}
+
+@media (min-width: 1200px) {
+  .hero-grid-section {
+    background-size: 100% 100%, 2vw 2vw, 2vw 2vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-grid-section {
+    padding: 4rem 5rem 7rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-grid-section {
+    padding: 4.5rem 13rem 7.5rem;
+  }
+}
+
+/* Triple-layered draggable retro window */
+.retro-window-wrap {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  touch-action: none;
+  will-change: transform;
+}
+
+.retro-shadow-outer,
+.retro-shadow-mid {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--gray-900);
+  pointer-events: none;
+}
+
+.retro-shadow-outer {
+  top: 14px;
+  left: 14px;
+  background: var(--gray-400);
+  z-index: -2;
+}
+
+.retro-shadow-mid {
+  top: 7px;
+  left: 7px;
+  background: var(--gray-100);
+  z-index: -1;
+}
+
+.retro-window {
+  display: flex;
+  flex-direction: column;
+  background: var(--gray-100);
+  border: 2px solid var(--gray-900);
+}
+
+.retro-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.35rem 0.6rem;
+  border-bottom: 2px solid var(--gray-900);
+  background: linear-gradient(to bottom, var(--gray-50), var(--gray-300));
+  font-family: var(--font-helvetica);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  color: var(--gray-800);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.retro-titlebar.is-dragging {
+  cursor: grabbing;
+}
+
+.retro-controls {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.retro-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  border: 2px solid var(--gray-900);
+  cursor: pointer;
+  padding: 0;
+}
+
+.retro-dot-red {
+  background: linear-gradient(to bottom, #fecaca, #f87171);
+}
+
+.retro-dot-yellow {
+  background: linear-gradient(to bottom, #fef08a, #facc15);
+}
+
+.retro-dot-green {
+  background: linear-gradient(to bottom, #bbf7d0, #4ade80);
+}
+
+.retro-title-text {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+.retro-title-spacer {
+  flex: 1;
+}
+
+.retro-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .retro-body {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2.25rem;
+    padding: 2.25rem 3.25rem;
+  }
+}
+
+.retro-avatar-col {
+  width: 128px;
+  margin: 0 auto;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .retro-avatar-col {
+    margin: 0;
+  }
+}
+
+.retro-avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 9999px;
+  border: 4px solid var(--gray-100);
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--gray-300);
+}
+
+.retro-message {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 22px;
+  color: var(--gray-600);
+}
+
+.retro-message a {
+  color: var(--yellow-600);
+  text-decoration: underline;
+}
+
+.retro-message a:hover {
+  opacity: 0.8;
+}
