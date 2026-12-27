@@ -1,42 +1,6 @@
 (function () {
   'use strict';
 
-  function initMobileMenu() {
-    var toggle = document.getElementById('mobile-menu-toggle');
-    var panel = document.getElementById('mobile-nav-panel');
-    var iconOpen = document.getElementById('mobile-icon-open');
-    var iconClose = document.getElementById('mobile-icon-close');
-
-    if (!toggle || !panel || !iconOpen || !iconClose) {
-      return;
-    }
-
-    function setOpen(isOpen) {
-      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      panel.classList.toggle('is-hidden', !isOpen);
-      iconOpen.classList.toggle('is-hidden', isOpen);
-      iconClose.classList.toggle('is-hidden', !isOpen);
-    }
-
-    toggle.addEventListener('click', function () {
-      var expanded = toggle.getAttribute('aria-expanded') === 'true';
-      setOpen(!expanded);
-    });
-
-    panel.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        setOpen(false);
-      });
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-        setOpen(false);
-        toggle.focus();
-      }
-    });
-  }
-
   function initDraggableWindow() {
     var header = document.getElementById('modal-header');
     var target = document.getElementById('modal-move-target');
@@ -156,7 +120,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    initMobileMenu();
     initDraggableWindow();
     initBlogSearch();
   });
