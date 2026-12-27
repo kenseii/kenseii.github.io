@@ -9,9 +9,9 @@ YO :-)
 
 I currently work on backend and cloud (mainly AWS) services used to process and store various data coming from computer vision models running on edge devices.
 
-2019, 2020 and 2021 i was working on location/mapping related software solutions combining open source GIS tools and Cloud(GCP/AWS)
+2019 - 2021 I worked on location/mapping solutions relying on open source GIS tools on Cloud(GCP/AWS)
 
-Before that I worked on open source ERP(Odoo, ERPnext) implementation projects for African and European institutions.
+2014 - 2018 I worked on open source accounting systems for African and European institutions.
 
 ### Timezones / 時間帯:
 GMT+9 or GMT+2
@@ -27,9 +27,9 @@ GMT+9 or GMT+2
 
 ### Work / 仕事のお問い合わせ
 
-I sometimes do consulting work so feel free to reach out on my social networks.
+I sometimes do consulting work so feel free to reach out on my socials.
 
 
 ### Hobbies / 趣味
 
-Karate, Judo, 演歌, 温泉, South park
+Weightlifting, Judo, 演歌, 温泉, Scavenger's reign, Common side effects, Blake & Mortimer
